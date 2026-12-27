@@ -1,6 +1,6 @@
 cask "stage" do
-  version "0.1.134"
-  sha256 "f996b43459f53fabf48b3b7661f51417e11c42ebd5a9d1bd09599febbbd13e8b"
+  version "0.1.139"
+  sha256 "4d04b5e684821206c181bdf6fcf353796e8c4a0845cb6144786f2a3da70883c4"
 
   url "https://downloads.stage.video/mac/STAGE-#{version}-arm64.dmg"
   name "STAGE"
